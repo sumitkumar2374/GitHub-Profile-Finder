@@ -1,10 +1,3 @@
-# Here are the commit lists for contribution graph 
-
-- 1st/2nd commit list
-- 3rd commit list to attach some imp file
-- 4th commit list to preview
-- 5th commit list to change 
-
 # 🔍 GitHub Profile Finder
 
 A simple and responsive web application that allows users to search GitHub profiles using the GitHub REST API.
